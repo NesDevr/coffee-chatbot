@@ -1,6 +1,6 @@
 import ChatWidget from "@/components/ChatWidget";
 import { Navbar } from "@/components/navbar";
-import { MessageCircle, Quote, Star } from "lucide-react";
+import { Quote, Star } from "lucide-react";
 import Image from "next/image";
 
 const products = [

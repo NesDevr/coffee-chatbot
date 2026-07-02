@@ -1,7 +1,12 @@
 allowBuilds:
+  esbuild: false
   msw: true
   sharp: true
   unrs-resolver: true
+overrides:
+  esbuild: 0.28.1
+  js-yaml: 4.2.0
+  postcss: 8.5.15
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver

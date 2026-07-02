@@ -6,8 +6,6 @@ import {
   CardAction,
   CardContent,
   CardDescription,
-  CardFooter,
-  CardHeader,
 } from "./card";
 import { Label } from "./label";
 import { Input } from "./input";
